@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="The personal portfolio of Sasanka Croos — researcher, builder, and curious mind.">
+  <title>Sasanka Croos — Field Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Sasanka Croos home"><span class="wordmark-icon">S<span>.</span></span><span class="wordmark-label">FIELD NOTES<br><small>PERSONAL PORTFOLIO</small></span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#map">Explore</a><a href="#contact">Contact</a></nav>
+    <div class="top-actions"><div class="level-chip"><span class="level-dot"></span><span>LVL <b id="level">01</b></span><span class="xp-mini"><i id="xpMini"></i></span><span id="xpText">0 XP</span></div><button class="theme-btn" id="themeToggle" aria-label="Toggle light theme" title="Toggle theme">◐</button></div>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> A SMALL CORNER OF THE INTERNET <span class="eyebrow-line"></span> <span>EST. NOW</span></div>
+        <h1>Curious by<br>nature<span class="hero-period">.</span><br><em>Researcher</em><span class="amp">&</span><br><em>maker.</em></h1>
+        <p class="hero-intro">Hi, I’m <strong>Sasanka Croos</strong>. Welcome to my field notes — a living map of the questions I chase, the things I make, and the ideas I’m still figuring out.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#map">Explore the map <span>↘</span></a><a class="button button-quiet" href="Kesten_Sasanka_Croos_CRiSiSLab_CV.pdf" target="_blank" rel="noopener">Open my CV <span>↗</span></a></div>
+        <div class="hero-caption"><span class="caption-star">✳</span> NO FAST TRAVEL. GOOD THINGS TAKE CURIOSITY.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of a glowing research compass">
+        <div class="art-label art-label-top">FIG. 01 <span>—</span> COMPASS FOR THE CURIOUS</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
+        <div class="compass"><div class="compass-ring"><span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span><div class="needle"><i></i><b></b></div><div class="compass-core">S</div></div></div>
+        <div class="art-cross cross-a">+</div><div class="art-cross cross-b">+</div><div class="art-label art-label-bottom">FOLLOW THE QUESTION <span>→</span></div><div class="art-coord">41° 17' S<br>174° 46' E</div><div class="art-stamp">STAY<br>CURIOUS</div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+    <section class="about wrap section-pad" id="about"><div class="section-kicker"><span>01</span><span class="kicker-rule"></span> THE PERSON BEHIND THE NOTES</div><div class="about-grid"><h2>Curiosity is<br>a <em>practice.</em></h2><div class="about-body"><p>I’m drawn to work that starts with a good question. This page is an evolving snapshot of my path through research and making, with a little room for play along the way.</p><p>My CV is the best place to find the concrete details. The map below is a more personal guide to the topics and directions I’m exploring.</p><div class="about-signature">Sasanka <span>✳</span></div></div></div></section>
+    <section class="map-section" id="map"><div class="wrap section-pad"><div class="section-kicker"><span>02</span><span class="kicker-rule"></span> PICK A PATH <span class="kicker-side">3 DESTINATIONS <span>·</span> 1 BONUS</span></div><div class="map-heading"><div><h2>The curiosity<br><em>map.</em></h2><p>Choose a destination. Every stop gives you a little XP.</p></div><div class="map-progress"><div class="progress-title"><span>EXPLORATION PROGRESS</span><span id="progressLabel">0 / 3</span></div><div class="progress-track"><i id="progressBar"></i></div><span class="progress-hint">Your progress stays on this device.</span></div></div>
+      <div class="destination-list">
+        <button class="destination" data-stop="about" aria-expanded="false"><span class="dest-number">01</span><span class="dest-icon">◎</span><span class="dest-main"><span class="dest-title">The researcher</span><span class="dest-desc">A little about the mind behind the work.</span></span><span class="dest-tag">START HERE</span><span class="dest-arrow">↗</span><span class="dest-details">I’m interested in following questions carefully and learning through research. For my current affiliation and experience, see the CV linked above.</span></button>
+        <button class="destination" data-stop="interests" aria-expanded="false"><span class="dest-number">02</span><span class="dest-icon">⌘</span><span class="dest-main"><span class="dest-title">The lab notebook</span><span class="dest-desc">Ideas, research directions, open questions.</span></span><span class="dest-tag">IN PROGRESS</span><span class="dest-arrow">↗</span><span class="dest-details">My CV connects me with CRiSiS Lab. I’m shaping this notebook into a clearer account of the specific topics, methods, and questions I’m working on.</span></button>
+        <button class="destination" data-stop="work" aria-expanded="false"><span class="dest-number">03</span><span class="dest-icon">↗</span><span class="dest-main"><span class="dest-title">Things I’ve made</span><span class="dest-desc">Projects and experiments, collected over time.</span></span><span class="dest-tag">FIELD LOG</span><span class="dest-arrow">↗</span><span class="dest-details">This field log is ready for project write-ups. Open the CV for the verified experience and details currently available.</span></button>
+      </div>
+      <button class="secret-card" id="secretCard"><span class="secret-spark">✳</span><span><b>Found a field signal?</b><small>There’s a little bonus for the curious.</small></span><span class="secret-action">TUNE IN <span>↗</span></span></button>
+    </div></section>
+    <section class="contact wrap section-pad" id="contact"><div class="section-kicker"><span>03</span><span class="kicker-rule"></span> NEXT TRANSMISSION</div><div class="contact-card"><div class="contact-orbit">✳</div><div><div class="contact-overline">GOT A GOOD QUESTION?</div><h2>Let’s start<br><em>a conversation.</em></h2><p>The best things often begin with a hello.</p></div><a class="button button-primary" href="Kesten_Sasanka_Croos_CRiSiSLab_CV.pdf" target="_blank" rel="noopener">Open my CV <span>↗</span></a></div></section>
+  </main>
+  <footer class="footer wrap"><a class="footer-mark" href="#top">S<span>.</span></a><span>MADE WITH CURIOSITY BY SASANKA CROOS</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
